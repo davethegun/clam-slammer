@@ -2,9 +2,9 @@
 
 [Walk into the Clam Slammer](https://davethegun.github.io/clam-slammer/), the medieval jail for stream timeouts.
 
-Use WASD to walk and drag to look around. Double-click to capture the mouse and press Esc to release it. The doors open automatically. Press 1 for the street, 2 for the gate, 3 for the cell and H to hide the controls.
+Use WASD to walk and drag to look around. Double-click to capture the mouse and press Esc to release it. The doors open automatically. Press 1 for the street, 2 for the gate, 3 for the cell, 4 for the guardroom and H to hide the controls.
 
-On a touchscreen, drag to look around, hold the arrows to move or tap Street, Gate or Cell.
+On a touchscreen, drag to look around, hold the arrows to move or tap Street, Gate, Cell or Guardroom.
 
 The walkthrough requires WebGL 2. The self-contained index.html also runs offline.
 
